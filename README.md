@@ -1,0 +1,17 @@
+# 一日五島：五種因果推論方法
+
+用五座可以操作的島，理解五種因果推論方法：
+
+1. 最佳動態治療規則（ODTR）
+2. 縱向修正治療政策（LMTP）
+3. Trend-in-trend
+4. Instrumented difference-in-differences
+5. Riesz representation 與 Auto-DML
+
+線上版：https://kiwi710680.github.io/five-isles/
+
+整個網頁就是一個 `index.html`，下載後離線也能開。需要支援 WebGL2 的瀏覽器才看得到立體地形，建議用電腦看。
+
+島上的病人與互動數字都是合成資料，不是任何研究的結果，也不能用來做臨床判斷。文獻列在頁面最後。
+
+內嵌字型為 Noto Serif TC、Noto Sans TC 與 LXGW WenKai TC 的子集，採用 SIL Open Font License 1.1。
