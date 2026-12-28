@@ -10,7 +10,12 @@
 
 線上版：https://kiwi710680.github.io/five-isles/
 
-下一篇：[時間零點，不死時間偏誤與目標試驗模擬](https://kiwi710680.github.io/time-zero/)
+同一個系列：
+
+- [時間零點：不死時間偏誤與目標試驗模擬](https://kiwi710680.github.io/time-zero/)
+- [時間高原：同一個主題，用地形再講一次](https://kiwi710680.github.io/time-plateau/)
+- [擺平：AIPW、TMLE、DML 為什麼是一家人](https://kiwi710680.github.io/hanging-balance/)
+- [因人而異：異質處理效果的方法怎麼來的](https://kiwi710680.github.io/who-benefits/)
 
 整個網頁就是一個 `index.html`，下載後離線也能開。需要支援 WebGL2 的瀏覽器才看得到立體地形，建議用電腦看。
 
